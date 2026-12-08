@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "turkish",
+      "region": "Turkish",
+      "file": "turkish.json",
+      "version": 1
+    },
+    {
+      "id": "russian",
+      "region": "Russian",
+      "file": "russian.json",
+      "version": 1
+    },
+    {
+      "id": "international",
+      "region": "International",
+      "file": "international.json",
+      "version": 1
+    }
+  ]
+}
