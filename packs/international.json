@@ -1,46 +1,10 @@
 {
   "schemaVersion": 1,
   "packId": "international",
-  "packVersion": 2,
+  "packVersion": 4,
   "region": "International",
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-21",
   "stations": [
-    {
-      "id": "international_bbc_world_service",
-      "name": "BBC World Service",
-      "frequency": "",
-      "streamUrl": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "MP3",
-      "language": "en",
-      "country": "GB",
-      "logoUrl": "",
-      "sourceWebsite": "https://www.bbc.co.uk/worldserviceradio",
-      "sourceOrigin": "public-directory-live-tested",
-      "verifiedDate": "2026-12-08",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 1
-    },
-    {
-      "id": "international_npr",
-      "name": "NPR News",
-      "frequency": "",
-      "streamUrl": "https://npr-ice.streamguys1.com/live.mp3",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "MP3",
-      "language": "en",
-      "country": "US",
-      "logoUrl": "",
-      "sourceWebsite": "https://www.npr.org/",
-      "sourceOrigin": "public-directory-live-tested",
-      "verifiedDate": "2026-12-08",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 2
-    },
     {
       "id": "international_radio_paradise",
       "name": "Radio Paradise",
@@ -57,7 +21,25 @@
       "verifiedDate": "2026-12-08",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 3
+      "sortOrder": 1
+    },
+    {
+      "id": "international_radio_paradise_mellow",
+      "name": "Radio Paradise Mellow Mix",
+      "frequency": "",
+      "streamUrl": "https://stream.radioparadise.com/mellow-128",
+      "fallbackStreamUrl": "",
+      "streamFormat": "ICECAST",
+      "codec": "AAC",
+      "language": "en",
+      "country": "US",
+      "logoUrl": "",
+      "sourceWebsite": "https://radioparadise.com/",
+      "sourceOrigin": "public-directory-live-tested",
+      "verifiedDate": "2026-12-21",
+      "isVerified": true,
+      "category": "Pop & Entertainment",
+      "sortOrder": 2
     },
     {
       "id": "international_jazz24",
@@ -75,7 +57,7 @@
       "verifiedDate": "2026-12-08",
       "isVerified": true,
       "category": "Jazz",
-      "sortOrder": 4
+      "sortOrder": 3
     },
     {
       "id": "international_fip",
@@ -93,43 +75,7 @@
       "verifiedDate": "2026-12-08",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 5
-    },
-    {
-      "id": "international_france_info",
-      "name": "France Info",
-      "frequency": "",
-      "streamUrl": "https://icecast.radiofrance.fr/franceinfo-hifi.aac",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "AAC",
-      "language": "fr",
-      "country": "FR",
-      "logoUrl": "",
-      "sourceWebsite": "https://www.radiofrance.fr/franceinfo",
-      "sourceOrigin": "user-candidate-live-tested",
-      "verifiedDate": "2026-12-10",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 6
-    },
-    {
-      "id": "international_france_inter",
-      "name": "France Inter",
-      "frequency": "",
-      "streamUrl": "https://icecast.radiofrance.fr/franceinter-hifi.aac",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "AAC",
-      "language": "fr",
-      "country": "FR",
-      "logoUrl": "",
-      "sourceWebsite": "https://www.radiofrance.fr/franceinter",
-      "sourceOrigin": "user-candidate-live-tested",
-      "verifiedDate": "2026-12-10",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 7
+      "sortOrder": 4
     },
     {
       "id": "international_bbc_radio_1",
@@ -147,7 +93,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 8
+      "sortOrder": 5
     },
     {
       "id": "international_bbc_radio_2",
@@ -165,7 +111,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 9
+      "sortOrder": 6
     },
     {
       "id": "international_bbc_6music",
@@ -183,25 +129,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Rock & Alternative",
-      "sortOrder": 10
-    },
-    {
-      "id": "international_kexp",
-      "name": "KEXP 90.3 FM",
-      "frequency": "",
-      "streamUrl": "https://kexp.streamguys1.com/kexp160.aac",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "AAC",
-      "language": "en",
-      "country": "US",
-      "logoUrl": "",
-      "sourceWebsite": "https://www.kexp.org/",
-      "sourceOrigin": "user-candidate-live-tested",
-      "verifiedDate": "2026-12-10",
-      "isVerified": true,
-      "category": "Rock & Alternative",
-      "sortOrder": 11
+      "sortOrder": 7
     },
     {
       "id": "international_swiss_pop",
@@ -219,7 +147,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 12
+      "sortOrder": 8
     },
     {
       "id": "international_swiss_jazz",
@@ -237,7 +165,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Jazz",
-      "sortOrder": 13
+      "sortOrder": 9
     },
     {
       "id": "international_swiss_classic",
@@ -255,7 +183,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Classical",
-      "sortOrder": 14
+      "sortOrder": 10
     },
     {
       "id": "international_somafm_groove_salad",
@@ -273,7 +201,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Chill & Downtempo",
-      "sortOrder": 15
+      "sortOrder": 11
     },
     {
       "id": "international_somafm_beat_blender",
@@ -291,7 +219,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Dance & Electronic",
-      "sortOrder": 16
+      "sortOrder": 12
     },
     {
       "id": "international_somafm_drone_zone",
@@ -309,7 +237,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Chill & Downtempo",
-      "sortOrder": 17
+      "sortOrder": 13
     },
     {
       "id": "international_somafm_sonic_universe",
@@ -327,7 +255,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Jazz",
-      "sortOrder": 18
+      "sortOrder": 14
     },
     {
       "id": "international_fip_electro",
@@ -345,7 +273,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Dance & Electronic",
-      "sortOrder": 19
+      "sortOrder": 15
     },
     {
       "id": "international_nightwave_plaza",
@@ -363,7 +291,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Synthwave",
-      "sortOrder": 20
+      "sortOrder": 16
     }
   ]
 }
