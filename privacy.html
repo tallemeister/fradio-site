@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRadio AZ – Privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b1b1f; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  .muted { color: #5e5e66; }
+</style>
+</head>
+<body>
+<h1>FRadio AZ – Privacy policy</h1>
+<p class="muted">Last updated: 17 December 2026 (app version 2.5.1). Applies to the FRadio AZ phone app on Google Play and the FRadio AZ car edition.</p>
+
+<p>FRadio AZ is an internet radio player. It has no user accounts and does not ask for your name, e-mail, contacts or location. The developer does not run its own server that collects data from the app. The phone app sends anonymous usage statistics to Google Analytics for Firebase and, in the free version, shows a Google AdMob banner (see below). The car edition contains no Google code, no statistics and no ads.</p>
+
+<h2>Free and Pro</h2>
+<p>All built-in stations (17 Azerbaijani stations and the 47 stations of the Turkish, Russian and International packs) and unlimited favorites are free for everyone. FRadio Pro adds live pause and rewind and unlimited own stream links (the free version has one); on the phone it also removes the ad and lets you link a car. The data practices below are the same for free and Pro users, except that Pro users on the phone see no ads.</p>
+
+<h2>What stays on your device</h2>
+<ul>
+  <li>Your favorites, own stream links, language and other settings, and backup files you export yourself.</li>
+  <li>The live pause/rewind buffer (Pro): a temporary file in the app's cache. It is deleted when you change station, stop playback or close the app.</li>
+  <li>Camera (phone app, "Link my car" only): the camera reads the QR code on your car's screen. Images are processed on the phone and are never stored or sent.</li>
+  <li>Car edition: the Pro license file for your car, if you have one.</li>
+</ul>
+
+<h2>Connections the app makes</h2>
+<ul>
+  <li><strong>Radio stations:</strong> to play a station, your device connects directly to that station's streaming server (for your own links, to the address you entered, including <code>.pls</code> / <code>.m3u</code> playlist addresses). Like any website, the stream server sees your IP address and technical request data; FRadio AZ has no control over what broadcasters log.</li>
+  <li><strong>Encryption:</strong> streams use encrypted HTTPS connections, with one exception: two built-in Azerbaijani stations, <strong>Avto FM 107.7</strong> and <strong>ASAN Radio 100.0</strong>, are offered by their broadcasters only over plain HTTP. For these two stations the audio stream is not encrypted, so someone on the same network could see that you are listening to them. Plain HTTP is allowed only for those two exact servers; your own stream links must use HTTPS.</li>
+  <li><strong>Station list and regional packs:</strong> both editions download the current Azerbaijani station list from this website (hosted on GitHub Pages) when the app starts, and the Turkish, Russian and International packs at most once a day, plus when you tap "Update now". GitHub may log technical data such as your IP address; see GitHub's privacy statement.</li>
+  <li><strong>Car Pro license pickup (car edition only):</strong> until the car has a Pro license, the car edition asks this website for its license file in the background when the app starts and then every 15 minutes while the app is running and online. The file name it asks for is a one-way hash of the car's Android ID, not the ID itself. Once a valid license is installed, it stops asking. You can also import the license file from a USB stick; that makes no connection.</li>
+</ul>
+<p>The car edition connects only to radio stream servers and to this website. It contains no Google Play services, Firebase, AdMob or other Google code.</p>
+
+<h2>Anonymous usage statistics (phone app only)</h2>
+<p>The phone app from Google Play uses Google Analytics for Firebase to learn which stations are popular, so we can improve the station list. It sends:</p>
+<ul>
+  <li>which station you start, for how long you listen to it, and which stations you add to or remove from favorites (station name and ID, region, and whether it is a built-in or pack station);</li>
+  <li>whether you use the free version or Pro, when Pro is bought, and whether a regional pack update worked;</li>
+  <li>standard information Firebase collects automatically: a random app-instance ID, app version, device model, Android version, country and approximate region (derived from your IP address), sessions and in-app purchase events.</li>
+</ul>
+<p>We do <strong>not</strong> send the names or links of your own stream links (they are reported only as "custom stream"), song titles, your Google Play order number or your car's code. Collection of the Advertising ID and the Android ID is switched off for these statistics, ad personalization signals are switched off, and we do not link them to Google Ads. We only see totals in the Firebase console, not individual people. Google processes this data on our behalf and keeps it for the retention period set in Google Analytics (2 months by default). Google's use of the data is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<p><strong>There is currently no switch in the app to turn these statistics off.</strong> Clearing the app's storage or reinstalling it starts a new random app-instance ID. The car edition sends no statistics.</p>
+
+<h2>Ads (phone app, free version)</h2>
+<p>The free phone app shows one banner ad from Google AdMob, only on the station list, only with the phone in portrait, and never in split-screen, on tablets or large screens, or on car screens. Pro users see no ads, and the car edition has no ads at all. The Google Mobile Ads SDK collects your IP address, the advertising ID and app set ID, ad interactions, device information and diagnostic information, for advertising, analytics and fraud prevention. The data is encrypted in transit. You can reset or delete your advertising ID in Android Settings. Google's use of this data is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<p>At launch, the phone app is not offered on Google Play in the European Union, the European Economic Area or the United Kingdom.</p>
+
+<h2>Purchases</h2>
+<p>FRadio Pro on the phone is bought through Google Play. Payment details are handled by Google; the app only checks with Google Play on your device whether Pro was bought.</p>
+
+<h2>Using Pro in your car</h2>
+<p>If you choose to link your car, the phone app prepares a message with your car's code and your Google Play order number. Nothing is sent automatically: you decide whether to send it, and with which app (for example e-mail). The developer uses it only to issue the license file for that car, publishes that file on this website under the hashed file name described above, and keeps a record of issued licenses to enforce the one-car rule.</p>
+
+<h2>Reporting a broken station</h2>
+<p>"Report a broken station" opens your device's share menu with a short text: the station name and ID, its status and error, the app version and edition, and, for your own stream links only, the link itself. Nothing is sent unless you choose an app and send it yourself.</p>
+
+<h2>Station names and logos</h2>
+<p>Station names and logos belong to their owners. FRadio AZ is not affiliated with or endorsed by any radio station. Rights holders can ask for a logo to be removed at <a href="mailto:fradio.app@gmail.com">fradio.app@gmail.com</a>. The logos of the built-in stations are included in the app; showing them makes no network connection.</p>
+
+<h2>Children</h2>
+<p>FRadio AZ is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>When the app's data practices change, this page is updated and the date at the top changes.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <strong><a href="mailto:fradio.app@gmail.com">fradio.app@gmail.com</a></strong></p>
+</body>
+</html>
