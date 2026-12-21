@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "packId": "turkish",
-  "packVersion": 2,
+  "packVersion": 3,
   "region": "Turkish",
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-19",
   "stations": [
     {
       "id": "turkish_trt_fm",
@@ -60,24 +60,6 @@
       "sortOrder": 3
     },
     {
-      "id": "turkish_trt_haber",
-      "name": "TRT Radyo Haber",
-      "frequency": "",
-      "streamUrl": "https://trt.radyotvonline.net/trthaber",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "AAC",
-      "language": "tr",
-      "country": "TR",
-      "logoUrl": "",
-      "sourceWebsite": "https://radyo.trt.net.tr/",
-      "sourceOrigin": "public-directory-live-tested",
-      "verifiedDate": "2026-12-08",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 4
-    },
-    {
       "id": "turkish_power_turk",
       "name": "Power Türk",
       "frequency": "",
@@ -93,7 +75,7 @@
       "verifiedDate": "2026-12-08",
       "isVerified": true,
       "category": "Turkish Pop",
-      "sortOrder": 5
+      "sortOrder": 4
     },
     {
       "id": "turkish_power_turk_akustik",
@@ -111,7 +93,7 @@
       "verifiedDate": "2026-12-08",
       "isVerified": true,
       "category": "Turkish Pop",
-      "sortOrder": 6
+      "sortOrder": 5
     },
     {
       "id": "turkish_super_fm",
@@ -129,7 +111,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Turkish Pop",
-      "sortOrder": 7
+      "sortOrder": 6
     },
     {
       "id": "turkish_joy_turk",
@@ -147,7 +129,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Slow & Acoustic",
-      "sortOrder": 8
+      "sortOrder": 7
     },
     {
       "id": "turkish_metro_fm",
@@ -165,7 +147,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "International Hits",
-      "sortOrder": 9
+      "sortOrder": 8
     },
     {
       "id": "turkish_retro_turk",
@@ -183,7 +165,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Nostalgia (70s–90s)",
-      "sortOrder": 10
+      "sortOrder": 9
     },
     {
       "id": "turkish_radyo_d",
@@ -201,7 +183,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Turkish Pop",
-      "sortOrder": 11
+      "sortOrder": 10
     },
     {
       "id": "turkish_power_pop",
@@ -219,7 +201,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Pop Classics",
-      "sortOrder": 12
+      "sortOrder": 11
     },
     {
       "id": "turkish_radyo_turkuvaz",
@@ -237,7 +219,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Turkish Pop & Folk",
-      "sortOrder": 13
+      "sortOrder": 12
     },
     {
       "id": "turkish_odtu_rock",
@@ -255,7 +237,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Rock & Indie",
-      "sortOrder": 14
+      "sortOrder": 13
     }
   ]
 }

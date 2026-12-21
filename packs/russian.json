@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "packId": "russian",
-  "packVersion": 2,
+  "packVersion": 3,
   "region": "Russian",
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-19",
   "stations": [
     {
       "id": "russian_russkoe_radio",
@@ -60,42 +60,6 @@
       "sortOrder": 3
     },
     {
-      "id": "russian_mayak",
-      "name": "Маяк",
-      "frequency": "",
-      "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "MP3",
-      "language": "ru",
-      "country": "RU",
-      "logoUrl": "",
-      "sourceWebsite": "https://radiomayak.ru/",
-      "sourceOrigin": "public-directory-live-tested",
-      "verifiedDate": "2026-12-08",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 4
-    },
-    {
-      "id": "russian_vesti_fm",
-      "name": "Вести FM",
-      "frequency": "",
-      "streamUrl": "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_128kbps",
-      "fallbackStreamUrl": "",
-      "streamFormat": "ICECAST",
-      "codec": "MP3",
-      "language": "ru",
-      "country": "RU",
-      "logoUrl": "",
-      "sourceWebsite": "https://radiovesti.ru/",
-      "sourceOrigin": "public-directory-live-tested",
-      "verifiedDate": "2026-12-08",
-      "isVerified": true,
-      "category": "News & Talk",
-      "sortOrder": 5
-    },
-    {
       "id": "russian_dorozhnoe",
       "name": "Дорожное радио",
       "frequency": "",
@@ -111,7 +75,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 6
+      "sortOrder": 4
     },
     {
       "id": "russian_nashe",
@@ -129,7 +93,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Rock",
-      "sortOrder": 7
+      "sortOrder": 5
     },
     {
       "id": "russian_maximum",
@@ -147,7 +111,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Rock & Alternative",
-      "sortOrder": 8
+      "sortOrder": 6
     },
     {
       "id": "russian_novoe",
@@ -165,7 +129,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Pop & Entertainment",
-      "sortOrder": 9
+      "sortOrder": 7
     },
     {
       "id": "russian_jazz",
@@ -183,7 +147,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Jazz",
-      "sortOrder": 10
+      "sortOrder": 8
     },
     {
       "id": "russian_hermitage",
@@ -201,7 +165,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Jazz & Lounge",
-      "sortOrder": 11
+      "sortOrder": 9
     },
     {
       "id": "russian_record_chillout",
@@ -219,7 +183,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Chill & Downtempo",
-      "sortOrder": 12
+      "sortOrder": 10
     },
     {
       "id": "russian_record_deep",
@@ -237,7 +201,7 @@
       "verifiedDate": "2026-12-10",
       "isVerified": true,
       "category": "Dance & Electronic",
-      "sortOrder": 13
+      "sortOrder": 11
     }
   ]
 }
