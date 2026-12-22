@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRadio AZ – BYD üçün pulsuz radio</title>
+<meta name="description" content="BYD maşınları üçün pulsuz radio tətbiqi: 17 yerli FM stansiya və 40 musiqi stansiyası. Reklamsız. APK yüklə və quraşdır.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tallemeister.github.io/fradio-site/car.html">
+<meta property="og:title" content="FRadio AZ – BYD üçün pulsuz radio">
+<meta property="og:description" content="17 yerli FM stansiya + Türk, Rus və beynəlxalq musiqi. Pulsuz, reklamsız. Yüklə və quraşdır.">
+<meta property="og:image" content="https://tallemeister.github.io/fradio-site/img/car-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#2a0f57">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<style>
+  :root {
+    --text: #ffffff; --muted: #d9c8f2; --card: rgba(255,255,255,0.09); --line: rgba(255,255,255,0.16);
+    --pink: #ff8ad8; --pink-dark: #3a0d3a; --amber: #f2a206;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--text); line-height: 1.5;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: #1c0a40;
+    background-image: radial-gradient(1200px 700px at 85% -10%, #9a2aa6 0%, transparent 60%),
+                radial-gradient(900px 600px at -10% 30%, #3d2a9e 0%, transparent 60%),
+                linear-gradient(160deg, #24104f 0%, #3b1475 45%, #1c0a40 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 16px 18px 40px; }
+
+  /* language switch: one language visible at a time */
+  html[lang="az"] .ru, html[lang="ru"] .az { display: none !important; }
+
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; }
+  .brand img { width: 40px; height: 40px; }
+  .lang { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .lang button {
+    background: none; border: 0; color: var(--muted); font: inherit; font-weight: 600;
+    padding: 8px 14px; cursor: pointer; min-width: 52px;
+  }
+  .lang button[aria-pressed="true"] { background: var(--pink); color: var(--pink-dark); }
+
+  .hero { display: grid; gap: 22px; margin-top: 26px; align-items: center; }
+  @media (min-width: 820px) { .hero { grid-template-columns: 1fr 1.15fr; } }
+  h1 { font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.15; margin: 0 0 10px; }
+  .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 22px; }
+  .shot { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0,0,0,0.45); display: block; }
+
+  .dl {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    background: var(--pink); color: var(--pink-dark); text-decoration: none;
+    font-size: 1.25rem; font-weight: 800; padding: 18px 26px; border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(255,138,216,0.35); width: 100%; max-width: 420px;
+  }
+  .dl:active { transform: translateY(1px); }
+  .dl svg { width: 28px; height: 28px; flex: none; }
+  .meta { color: var(--muted); font-size: 0.92rem; margin: 10px 0 0; }
+  .note {
+    margin-top: 16px; padding: 12px 14px; border-radius: 12px; font-size: 0.95rem;
+    background: rgba(242,162,6,0.14); border: 1px solid rgba(242,162,6,0.45);
+  }
+
+  section { margin-top: 40px; }
+  h2 { font-size: 1.45rem; margin: 0 0 14px; }
+  h3 { font-size: 1.1rem; margin: 0 0 10px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .features { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  @media (min-width: 680px) { .features { grid-template-columns: 1fr 1fr; } }
+  .features li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; }
+  .features li span:first-child { font-size: 1.3rem; line-height: 1.2; }
+
+  .video { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+  .ways { display: grid; gap: 16px; }
+  @media (min-width: 820px) { .ways { grid-template-columns: 1.4fr 1fr; } }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 4px 0 14px 46px; }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
+    background: var(--pink); color: var(--pink-dark); font-weight: 800; display: grid; place-items: center;
+  }
+  .tag { display: inline-block; font-size: 0.8rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: rgba(255,255,255,0.14); margin-left: 6px; vertical-align: middle; }
+  .small { font-size: 0.92rem; color: var(--muted); }
+  code { background: rgba(255,255,255,0.12); padding: 1px 6px; border-radius: 6px; font-size: 0.92em; word-break: break-all; }
+
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 700; }
+  details p { margin: 10px 0 2px; color: var(--muted); }
+
+  .share { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn2 {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none; cursor: pointer;
+    background: rgba(255,255,255,0.12); color: var(--text); border: 1px solid var(--line);
+    font: inherit; font-weight: 700; padding: 12px 16px; border-radius: 12px;
+  }
+  .qr { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+  .qr img { flex: none; width: 150px; height: 150px; border-radius: 12px; background: #fff; padding: 8px; }
+
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
+  footer a, .card a, details a { color: var(--pink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand"><img src="img/fradio-icon-192.png" alt="">FRadio AZ</div>
+  <div class="lang" role="group" aria-label="Dil / Язык">
+    <button type="button" data-set-lang="az" aria-pressed="true">AZ</button>
+    <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div>
+    <h1 class="az">BYD maşınları üçün pulsuz radio</h1>
+    <h1 class="ru">Бесплатное радио для BYD</h1>
+    <p class="lead az">17 yerli FM stansiya, üstəlik Türk, Rus və beynəlxalq musiqi stansiyaları. Cəmi 57 stansiya, tamamilə pulsuz və reklamsız.</p>
+    <p class="lead ru">17 местных FM-станций, плюс турецкие, русские и мировые музыкальные станции. Всего 57 станций, полностью бесплатно и без рекламы.</p>
+
+    <a class="dl" href="FRadioAZ-car.apk" download="FRadioAZ-car.apk">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
+      <span class="az">Tətbiqi yüklə (APK)</span><span class="ru">Скачать приложение (APK)</span>
+    </a>
+    <p class="meta">
+      <span class="az">Versiya 2.5.5 · 4.3 MB · Android 8 və yuxarı</span>
+      <span class="ru">Версия 2.5.5 · 4,3 МБ · Android 8 и выше</span>
+    </p>
+    <div class="note">
+      <span class="az">📌 Bu versiya <b>maşının ekranı</b> üçündür. Telefon versiyası tezliklə Google Play-də olacaq.</span>
+      <span class="ru">📌 Эта версия для <b>экрана автомобиля</b>. Версия для телефона скоро появится в Google Play.</span>
+    </div>
+  </div>
+  <img class="shot" src="img/car-screen.jpg" width="1280" height="720" alt="FRadio AZ BYD ekranında / FRadio AZ на экране BYD">
+</div>
+
+<section>
+  <h2 class="az">Nə var?</h2><h2 class="ru">Что внутри?</h2>
+  <ul class="features">
+    <li><span>📻</span><span class="az">Azad Azərbaycan, İctimai, Avto FM, Media FM, 106 FM, Xəzər FM və digər yerli stansiyalar</span><span class="ru">Azad Azərbaycan, İctimai, Avto FM, Media FM, 106 FM, Xəzər FM и другие местные станции</span></li>
+    <li><span>🌍</span><span class="az">Türk, Rus və beynəlxalq musiqi stansiyaları</span><span class="ru">Турецкие, русские и мировые музыкальные станции</span></li>
+    <li><span>🚗</span><span class="az">Böyük düymələr, gecə gözü yormayan tünd dizayn</span><span class="ru">Крупные кнопки, тёмная тема для езды ночью</span></li>
+    <li><span>⭐</span><span class="az">Sevimli stansiyalar</span><span class="ru">Избранные станции</span></li>
+    <li><span>🔄</span><span class="az">İnternet kəsiləndə özü yenidən qoşulur</span><span class="ru">При пропаже интернета само переподключается</span></li>
+    <li><span>▶️</span><span class="az">Açanda son dinlədiyiniz stansiya özü başlayır</span><span class="ru">При открытии сразу включает последнюю станцию</span></li>
+    <li><span>🗣️</span><span class="az">Azərbaycan, rus və ingilis dilində</span><span class="ru">Азербайджанский, русский и английский языки</span></li>
+    <li><span>🚫</span><span class="az">Reklam yoxdur, qeydiyyat lazım deyil</span><span class="ru">Без рекламы и без регистрации</span></li>
+  </ul>
+</section>
+
+<!-- Install video. To show it, put the YouTube link in VIDEO_URL at the bottom of this file. -->
+<section id="video-section" hidden>
+  <h2 class="az">Quraşdırma videosu</h2><h2 class="ru">Видео: как установить</h2>
+  <div class="video" id="video-box"></div>
+</section>
+
+<section id="install">
+  <h2 class="az">Necə quraşdırmaq olar?</h2><h2 class="ru">Как установить?</h2>
+  <div class="ways">
+    <div class="card">
+      <h3><span class="az">USB fləşka ilə</span><span class="ru">Через флешку</span><span class="tag az">ən asan</span><span class="tag ru">проще всего</span></h3>
+      <ol class="steps">
+        <li class="az">Yuxarıdakı düymə ilə faylı kompüterə və ya telefona yükləyin.</li>
+        <li class="ru">Скачайте файл кнопкой выше на компьютер или телефон.</li>
+        <li class="az"><code>FRadioAZ-car.apk</code> faylını USB fləşkaya köçürün, birbaşa fləşkanın içinə (qovluğa qoymayın). Telefondan köçürmək üçün USB-C fləşka da olar.</li>
+        <li class="ru">Скопируйте файл <code>FRadioAZ-car.apk</code> на флешку, прямо в корень (не в папку). С телефона можно скопировать на флешку с USB-C.</li>
+        <li class="az">Fləşkanı maşının USB girişinə taxın.</li>
+        <li class="ru">Вставьте флешку в USB-разъём машины.</li>
+        <li class="az">Maşının ekranında fayl menecerini açın, fləşkanı seçin və <code>FRadioAZ-car.apk</code> faylına toxunun.</li>
+        <li class="ru">На экране машины откройте файловый менеджер, выберите флешку и нажмите на <code>FRadioAZ-car.apk</code>.</li>
+        <li class="az">"Quraşdır" düyməsini basın. "Naməlum mənbələr" barədə soruşsa, icazə verin.</li>
+        <li class="ru">Нажмите «Установить». Если спросит про «неизвестные источники», разрешите.</li>
+        <li class="az">Hazırdır! FRadio AZ tətbiqlər siyahısında görünəcək.</li>
+        <li class="ru">Готово! FRadio AZ появится в списке приложений.</li>
+      </ol>
+      <p class="small az">Menyular BYD modelindən asılı olaraq bir az fərqli ola bilər.</p>
+      <p class="small ru">Меню может немного отличаться в разных моделях BYD.</p>
+    </div>
+    <div class="card">
+      <h3><span class="az">Maşının brauzeri ilə</span><span class="ru">Через браузер машины</span></h3>
+      <p class="az">Maşınınızda brauzer varsa, bu ünvanı orada açın:</p>
+      <p class="ru">Если в машине есть браузер, откройте в нём этот адрес:</p>
+      <p><code>tallemeister.github.io/fradio-site</code></p>
+      <p class="az">Sonra "Tətbiqi yüklə" düyməsini basın, yüklənmiş faylı açın və quraşdırın.</p>
+      <p class="ru">Затем нажмите «Скачать приложение», откройте скачанный файл и установите.</p>
+      <h3 style="margin-top:22px"><span class="az">Yeni versiya çıxanda</span><span class="ru">Когда выйдет новая версия</span></h3>
+      <p class="az">Faylı bu səhifədən yenidən yükləyin və eyni qaydada quraşdırın. Sevimli stansiyalarınız silinmir.</p>
+      <p class="ru">Скачайте файл с этой страницы заново и установите так же. Избранное сохранится.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="az">Suallar</h2><h2 class="ru">Вопросы</h2>
+  <details>
+    <summary><span class="az">Həqiqətən pulsuzdur?</span><span class="ru">Это правда бесплатно?</span></summary>
+    <p class="az">Bəli. Bütün 57 stansiya və sevimlilər pulsuzdur, reklam yoxdur.</p>
+    <p class="ru">Да. Все 57 станций и избранное бесплатны, рекламы нет.</p>
+  </details>
+  <details>
+    <summary><span class="az">Telefon "fayl zərərli ola bilər" yazır. Təhlükəlidir?</span><span class="ru">Телефон пишет «файл может быть опасен». Это опасно?</span></summary>
+    <p class="az">Xeyr. Brauzerlər Google Play-dən olmayan hər APK faylı üçün belə yazır. Faylı yalnız bu səhifədən yükləyin, başqa yerdən göndərilən faylları quraşdırmayın.</p>
+    <p class="ru">Нет. Браузеры пишут так про любой APK не из Google Play. Скачивайте файл только с этой страницы и не ставьте файлы, присланные из других мест.</p>
+  </details>
+  <details>
+    <summary><span class="az">İnternet lazımdır? Nə qədər trafik gedir?</span><span class="ru">Нужен ли интернет? Сколько трафика уходит?</span></summary>
+    <p class="az">Bəli, radio internetlə işləyir: maşının SIM kartı və ya telefonun hotspotu ilə. Stansiyadan asılı olaraq saatda təxminən 30–60 MB.</p>
+    <p class="ru">Да, радио работает через интернет: SIM-карта машины или раздача с телефона. Примерно 30–60 МБ в час, в зависимости от станции.</p>
+  </details>
+  <details>
+    <summary><span class="az">Quraşdırılmır. Nə edim?</span><span class="ru">Не устанавливается. Что делать?</span></summary>
+    <p class="az">Faylın tam yükləndiyini yoxlayın (təxminən 4.3 MB), fləşkanı FAT32 və ya exFAT formatında istifadə edin və yenidən cəhd edin. Alınmasa, maşının modelini yazıb bizə göndərin: <a href="mailto:fradio.app@gmail.com">fradio.app@gmail.com</a></p>
+    <p class="ru">Проверьте, что файл скачался полностью (около 4,3 МБ), используйте флешку в формате FAT32 или exFAT и попробуйте ещё раз. Если не получится, напишите нам модель машины: <a href="mailto:fradio.app@gmail.com">fradio.app@gmail.com</a></p>
+  </details>
+</section>
+
+<section>
+  <h2 class="az">Dostlarla paylaşın</h2><h2 class="ru">Поделитесь с друзьями</h2>
+  <div class="card">
+    <div class="qr">
+      <img src="img/car-qr.png" width="150" height="150" alt="QR">
+      <div>
+        <p class="az" style="margin-top:0">BYD sürən dostunuz varsa, ona bu səhifəni göndərin və ya QR kodu göstərin.</p>
+        <p class="ru" style="margin-top:0">Если у друга BYD, отправьте ему эту страницу или покажите QR-код.</p>
+        <div class="share">
+          <a class="btn2" id="wa-share" href="https://wa.me/?text=FRadio%20AZ%20%E2%80%93%20BYD%20%C3%BC%C3%A7%C3%BCn%20pulsuz%20radio%3A%20https%3A%2F%2Ftallemeister.github.io%2Ffradio-site%2Fcar.html" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <button class="btn2" type="button" id="copy-link"><span class="az">🔗 Linki kopyala</span><span class="ru">🔗 Копировать ссылку</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="az">Problem və ya təklif: <a href="mailto:fradio.app@gmail.com">fradio.app@gmail.com</a> · <a href="privacy.html">Məxfilik siyasəti</a></p>
+  <p class="ru">Проблемы и предложения: <a href="mailto:fradio.app@gmail.com">fradio.app@gmail.com</a> · <a href="privacy.html">Политика конфиденциальности</a></p>
+  <p class="az">Stansiya adları və loqoları sahiblərinə məxsusdur. FRadio AZ radio stansiyaları ilə bağlı deyil.</p>
+  <p class="ru">Названия и логотипы станций принадлежат их владельцам. FRadio AZ не связан с радиостанциями.</p>
+  <p class="small">APK SHA-256 (signing certificate): <code>3fe079376ca2c03ecb7a71c48ad02003ce0ab7b15e3c8811010a051387d5b36c</code></p>
+</footer>
+
+</div>
+<script>
+  // Paste the YouTube link of the install video between the quotes, e.g.
+  // "https://youtu.be/abc123XYZ" or "https://www.youtube.com/watch?v=abc123XYZ".
+  // Leave it empty and the video section stays hidden.
+  var VIDEO_URL = "";
+
+  var PAGE_URL = "https://tallemeister.github.io/fradio-site/car.html";
+
+  (function () {
+    // Language: ?lang=ru, then saved choice, then browser language. Default Azerbaijani.
+    var param = (location.search.match(/[?&]lang=(az|ru)/) || [])[1];
+    var saved = null;
+    try { saved = localStorage.getItem("fradio-lang"); } catch (e) {}
+    var browser = (navigator.language || "").toLowerCase().indexOf("ru") === 0 ? "ru" : "az";
+    setLang(param || saved || browser);
+
+    document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        setLang(b.getAttribute("data-set-lang"));
+        try { localStorage.setItem("fradio-lang", document.documentElement.lang); } catch (e) {}
+      });
+    });
+
+    function setLang(l) {
+      if (l !== "ru") l = "az";
+      document.documentElement.lang = l;
+      document.querySelectorAll("[data-set-lang]").forEach(function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-set-lang") === l ? "true" : "false");
+      });
+      document.title = l === "ru" ? "FRadio AZ – бесплатное радио для BYD" : "FRadio AZ – BYD üçün pulsuz radio";
+      var wa = document.getElementById("wa-share");
+      var text = l === "ru" ? "FRadio AZ – бесплатное радио для BYD: " : "FRadio AZ – BYD üçün pulsuz radio: ";
+      wa.href = "https://wa.me/?text=" + encodeURIComponent(text + PAGE_URL);
+    }
+
+    // Install video (YouTube, privacy-enhanced mode).
+    var m = VIDEO_URL.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([A-Za-z0-9_-]{11})/);
+    if (m) {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + m[1] + "?rel=0";
+      f.title = "FRadio AZ";
+      f.allow = "encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.loading = "lazy";
+      document.getElementById("video-box").appendChild(f);
+      document.getElementById("video-section").hidden = false;
+    }
+
+    // Copy link button.
+    document.getElementById("copy-link").addEventListener("click", function () {
+      var btn = this;
+      var done = function () {
+        var old = btn.innerHTML;
+        btn.textContent = document.documentElement.lang === "ru" ? "✓ Скопировано" : "✓ Kopyalandı";
+        setTimeout(function () { btn.innerHTML = old; }, 1800);
+      };
+      var fallback = function () {
+        var t = document.createElement("textarea");
+        t.value = PAGE_URL; t.style.position = "fixed"; t.style.opacity = "0";
+        document.body.appendChild(t); t.select();
+        try { document.execCommand("copy"); done(); } catch (e) {}
+        document.body.removeChild(t);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(PAGE_URL).then(done, fallback);
+      } else {
+        fallback();
+      }
+    });
+  })();
+</script>
+</body>
+</html>
