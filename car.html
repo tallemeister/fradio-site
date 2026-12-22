@@ -147,7 +147,7 @@
     <li><span>📻</span><span class="az">Azad Azərbaycan, İctimai, Avto FM, Media FM, 106 FM, Xəzər FM və digər yerli stansiyalar</span><span class="ru">Azad Azərbaycan, İctimai, Avto FM, Media FM, 106 FM, Xəzər FM и другие местные станции</span></li>
     <li><span>🌍</span><span class="az">Türk, Rus və beynəlxalq musiqi stansiyaları</span><span class="ru">Турецкие, русские и мировые музыкальные станции</span></li>
     <li><span>🚗</span><span class="az">Böyük düymələr, gecə gözü yormayan tünd dizayn</span><span class="ru">Крупные кнопки, тёмная тема для езды ночью</span></li>
-    <li><span>⭐</span><span class="az">Sevimli stansiyalar</span><span class="ru">Избранные станции</span></li>
+    <li><span>⭐</span><span class="az">Seçilmişlər: bəyəndiyiniz stansiyalar bir yerdə</span><span class="ru">Избранное: любимые станции в одном месте</span></li>
     <li><span>🔄</span><span class="az">İnternet kəsiləndə özü yenidən qoşulur</span><span class="ru">При пропаже интернета само переподключается</span></li>
     <li><span>▶️</span><span class="az">Açanda son dinlədiyiniz stansiya özü başlayır</span><span class="ru">При открытии сразу включает последнюю станцию</span></li>
     <li><span>🗣️</span><span class="az">Azərbaycan, rus və ingilis dilində</span><span class="ru">Азербайджанский, русский и английский языки</span></li>
@@ -192,7 +192,7 @@
       <p class="az">Sonra "Tətbiqi yüklə" düyməsini basın, yüklənmiş faylı açın və quraşdırın.</p>
       <p class="ru">Затем нажмите «Скачать приложение», откройте скачанный файл и установите.</p>
       <h3 style="margin-top:22px"><span class="az">Yeni versiya çıxanda</span><span class="ru">Когда выйдет новая версия</span></h3>
-      <p class="az">Faylı bu səhifədən yenidən yükləyin və eyni qaydada quraşdırın. Sevimli stansiyalarınız silinmir.</p>
+      <p class="az">Faylı bu səhifədən yenidən yükləyin və eyni qaydada quraşdırın. Seçilmişləriniz silinmir.</p>
       <p class="ru">Скачайте файл с этой страницы заново и установите так же. Избранное сохранится.</p>
     </div>
   </div>
@@ -202,8 +202,15 @@
   <h2 class="az">Suallar</h2><h2 class="ru">Вопросы</h2>
   <details>
     <summary><span class="az">Həqiqətən pulsuzdur?</span><span class="ru">Это правда бесплатно?</span></summary>
-    <p class="az">Bəli. Bütün 57 stansiya və sevimlilər pulsuzdur, reklam yoxdur.</p>
+    <p class="az">Bəli. Bütün 57 stansiya və Seçilmişlər pulsuzdur, reklam yoxdur.</p>
     <p class="ru">Да. Все 57 станций и избранное бесплатны, рекламы нет.</p>
+  </details>
+  <details>
+    <summary><span class="az">Waze-ə keçəndə səs dayanır. Nə edim?</span><span class="ru">При переходе в Waze звук пропадает. Что делать?</span></summary>
+    <p class="az">Maşının sistemi arxa planda qalan tətbiqləri bəzən bağlayır. Maşının ayarlarında tətbiqlər və ya batareya bölməsini açın, FRadio AZ-ı seçin və onun arxa planda işləməsinə icazə verin (məhdudiyyəti söndürün). Menyunun adı modeldən asılı olaraq fərqli ola bilər.</p>
+    <p class="ru">Система машины иногда закрывает приложения в фоне. Откройте в настройках машины раздел приложений или батареи, выберите FRadio AZ и разрешите ему работать в фоне (снимите ограничения). Название меню зависит от модели.</p>
+    <p class="az">Waze danışanda radionun səsi bir anlıq azala bilər. Bu normaldır, sonra səs özü qayıdır.</p>
+    <p class="ru">Когда Waze говорит, радио может ненадолго стать тише. Это нормально, потом звук возвращается сам.</p>
   </details>
   <details>
     <summary><span class="az">Telefon "fayl zərərli ola bilər" yazır. Təhlükəlidir?</span><span class="ru">Телефон пишет «файл может быть опасен». Это опасно?</span></summary>
@@ -292,6 +299,7 @@
       f.allow = "encrypted-media; picture-in-picture; fullscreen";
       f.allowFullscreen = true;
       f.loading = "lazy";
+      f.referrerPolicy = "strict-origin-when-cross-origin"; // YouTube needs the page address, or it shows Error 153
       document.getElementById("video-box").appendChild(f);
       document.getElementById("video-link").href = "https://youtu.be/" + m[1];
       document.getElementById("video-section").hidden = false;
