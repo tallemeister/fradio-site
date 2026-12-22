@@ -104,7 +104,7 @@
   .qr img { flex: none; width: 150px; height: 150px; border-radius: 12px; background: #fff; padding: 8px; }
 
   footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
-  footer a, .card a, details a { color: var(--pink); }
+  footer a, .card a, details a, #video-section a { color: var(--pink); }
 </style>
 </head>
 <body>
@@ -159,6 +159,7 @@
 <section id="video-section" hidden>
   <h2 class="az">Quraşdırma videosu</h2><h2 class="ru">Видео: как установить</h2>
   <div class="video" id="video-box"></div>
+  <p class="small"><a id="video-link" href="#" target="_blank" rel="noopener"><span class="az">Video açılmırsa, YouTube-da baxın</span><span class="ru">Если видео не открывается, смотрите на YouTube</span></a></p>
 </section>
 
 <section id="install">
@@ -251,7 +252,7 @@
   // Paste the YouTube link of the install video between the quotes, e.g.
   // "https://youtu.be/abc123XYZ" or "https://www.youtube.com/watch?v=abc123XYZ".
   // Leave it empty and the video section stays hidden.
-  var VIDEO_URL = "";
+  var VIDEO_URL = "https://youtu.be/70p9Alz9emY";
 
   var PAGE_URL = "https://tallemeister.github.io/fradio-site/car.html";
 
@@ -292,6 +293,7 @@
       f.allowFullscreen = true;
       f.loading = "lazy";
       document.getElementById("video-box").appendChild(f);
+      document.getElementById("video-link").href = "https://youtu.be/" + m[1];
       document.getElementById("video-section").hidden = false;
     }
 
