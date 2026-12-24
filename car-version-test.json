@@ -1,0 +1,9 @@
+{
+  "versionCode": 9999,
+  "versionName": "TEST",
+  "notes": {
+    "az": "Bu, yalnız test bildirişidir. Yeni versiya yoxdur.",
+    "ru": "Это только тестовое уведомление. Новой версии нет.",
+    "en": "This is only a test notice. There is no new version."
+  }
+}

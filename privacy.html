@@ -12,7 +12,7 @@
 </head>
 <body>
 <h1>FRadio AZ – Privacy policy</h1>
-<p class="muted">Last updated: 22 December 2026 (app version 2.6.0). Applies to the FRadio AZ phone app on Google Play and the FRadio AZ car edition.</p>
+<p class="muted">Last updated: 24 December 2026 (app version 2.8.0). Applies to the FRadio AZ phone app on Google Play and the FRadio AZ car edition.</p>
 
 <p>FRadio AZ is an internet radio player. It has no user accounts and does not ask for your name, e-mail, contacts or location. The developer does not run its own server that collects data from the app. The phone app sends anonymous usage statistics to Google Analytics for Firebase (see below). FRadio AZ shows no ads, in any edition. The car edition contains no Google code and no statistics.</p>
 
@@ -30,9 +30,11 @@
 <h2>Connections the app makes</h2>
 <ul>
   <li><strong>Radio stations:</strong> to play a station, your device connects directly to that station's streaming server (for your own links, to the address you entered, including <code>.pls</code> / <code>.m3u</code> playlist addresses). Like any website, the stream server sees your IP address and technical request data; FRadio AZ has no control over what broadcasters log.</li>
+  <li><strong>No-silence mode:</strong> when the station you chose stops working, the app briefly connects to that station and to a few similar built-in stations to find one that works, and then plays it until your station is back. Their servers see the same technical data as when you play them yourself. You can switch this off in Settings.</li>
   <li><strong>Encryption:</strong> streams use encrypted HTTPS connections, with one exception: two built-in Azerbaijani stations, <strong>Avto FM 107.7</strong> and <strong>ASAN Radio 100.0</strong>, are offered by their broadcasters only over plain HTTP. For these two stations the audio stream is not encrypted, so someone on the same network could see that you are listening to them. Plain HTTP is allowed only for those two exact servers; your own stream links must use HTTPS.</li>
   <li><strong>Station list and regional packs:</strong> both editions download the current Azerbaijani station list from this website (hosted on GitHub Pages) when the app starts, and the Turkish, Russian and International packs at most once a day, plus when you tap "Update now". GitHub may log technical data such as your IP address; see GitHub's privacy statement.</li>
   <li><strong>Car Pro license pickup (car edition only):</strong> until the car has a Pro license, the car edition asks this website for its license file in the background when the app starts and then every 15 minutes while the app is running and online. The file name it asks for is a one-way hash of the car's Android ID, not the ID itself. Once a valid license is installed, it stops asking. You can also import the license file from a USB stick; that makes no connection.</li>
+  <li><strong>New version check (car edition only):</strong> the car edition reads a small file with the newest version number from this website when the app starts and every 12 hours while it is running. It sends no information about you or the car. The app never downloads or installs an update by itself.</li>
 </ul>
 <p>The car edition connects only to radio stream servers and to this website. It contains no Google Play services, Firebase or other Google code.</p>
 
