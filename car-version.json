@@ -1,5 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "2.8.0",
-  "notes": {}
+  "versionCode": 26,
+  "versionName": "2.8.1",
+  "notes": {
+    "az": "Oxutma düymələri avtomobil ekranına düzgün sığır.",
+    "ru": "Кнопки плеера теперь правильно помещаются на экране автомобиля.",
+    "en": "The player buttons now fit the car screen."
+  }
 }
