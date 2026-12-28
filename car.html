@@ -9,25 +9,25 @@
 <meta property="og:url" content="https://tallemeister.github.io/fradio-site/car.html">
 <meta property="og:title" content="FRadio AZ – BYD üçün pulsuz radio">
 <meta property="og:description" content="17 yerli FM stansiya + Türk, Rus və beynəlxalq musiqi. Pulsuz, reklamsız. Yüklə və quraşdır.">
-<meta property="og:image" content="https://tallemeister.github.io/fradio-site/img/car-og.jpg">
+<meta property="og:image" content="https://tallemeister.github.io/fradio-site/img/car-og-midnight.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="theme-color" content="#2a0f57">
+<meta name="theme-color" content="#1a1622">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <style>
   :root {
-    --text: #ffffff; --muted: #d9c8f2; --card: rgba(255,255,255,0.09); --line: rgba(255,255,255,0.16);
-    --pink: #ff8ad8; --pink-dark: #3a0d3a; --amber: #f2a206;
+    --text: #f5f3f7; --muted: #c9c3d1; --card: rgba(255,255,255,0.07); --line: rgba(255,255,255,0.18);
+    --red: #e11d48; --on-red: #ffffff; --link: #fb7185;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0; color: var(--text); line-height: 1.5;
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    background-color: #1c0a40;
-    background-image: radial-gradient(1200px 700px at 85% -10%, #9a2aa6 0%, transparent 60%),
-                radial-gradient(900px 600px at -10% 30%, #3d2a9e 0%, transparent 60%),
-                linear-gradient(160deg, #24104f 0%, #3b1475 45%, #1c0a40 100%);
+    background-color: #0d0b13;
+    background-image: radial-gradient(1000px 620px at 100% -5%, rgba(190,18,60,0.34) 0%, transparent 65%),
+                radial-gradient(900px 600px at -5% 85%, rgba(37,66,168,0.30) 0%, transparent 65%),
+                linear-gradient(160deg, #1a1622 0%, #14111b 45%, #0d0b13 100%);
     background-attachment: fixed;
     min-height: 100vh;
   }
@@ -44,7 +44,7 @@
     background: none; border: 0; color: var(--muted); font: inherit; font-weight: 600;
     padding: 8px 14px; cursor: pointer; min-width: 52px;
   }
-  .lang button[aria-pressed="true"] { background: var(--pink); color: var(--pink-dark); }
+  .lang button[aria-pressed="true"] { background: var(--red); color: var(--on-red); }
 
   .hero { display: grid; gap: 22px; margin-top: 26px; align-items: center; }
   @media (min-width: 820px) { .hero { grid-template-columns: 1fr 1.15fr; } }
@@ -54,9 +54,9 @@
 
   .dl {
     display: flex; align-items: center; justify-content: center; gap: 12px;
-    background: var(--pink); color: var(--pink-dark); text-decoration: none;
+    background: var(--red); color: var(--on-red); text-decoration: none;
     font-size: 1.25rem; font-weight: 800; padding: 18px 26px; border-radius: 18px;
-    box-shadow: 0 10px 30px rgba(255,138,216,0.35); width: 100%; max-width: 420px;
+    box-shadow: 0 10px 30px rgba(225,29,72,0.35); width: 100%; max-width: 420px;
   }
   .dl:active { transform: translateY(1px); }
   .dl svg { width: 28px; height: 28px; flex: none; }
@@ -84,7 +84,7 @@
   ol.steps li { counter-increment: s; position: relative; padding: 4px 0 14px 46px; }
   ol.steps li::before {
     content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
-    background: var(--pink); color: var(--pink-dark); font-weight: 800; display: grid; place-items: center;
+    background: var(--red); color: var(--on-red); font-weight: 800; display: grid; place-items: center;
   }
   .tag { display: inline-block; font-size: 0.8rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: rgba(255,255,255,0.14); margin-left: 6px; vertical-align: middle; }
   .small { font-size: 0.92rem; color: var(--muted); }
@@ -104,7 +104,7 @@
   .qr img { flex: none; width: 150px; height: 150px; border-radius: 12px; background: #fff; padding: 8px; }
 
   footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
-  footer a, .card a, details a, #video-section a { color: var(--pink); }
+  footer a, .card a, details a, #video-section a { color: var(--link); }
 </style>
 </head>
 <body>
