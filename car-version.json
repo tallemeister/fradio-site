@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "2.10.0",
+  "versionCode": 30,
+  "versionName": "2.11.0",
   "notes": {
-    "az": "Yeni: İnternet sərfiyyatı. Radionun bu gün, son 7 gündə və bu ay nə qədər internet sərf etdiyini görün. Hamı üçün pulsuzdur.\nCanlı yayımı geri çəkmə (Pro) çıxarıldı: yayımın yazılması radioların icazəsini tələb edə bilər.",
-    "ru": "Новое: расход трафика. Смотрите, сколько интернета радио использовало сегодня, за 7 дней и за месяц. Бесплатно для всех.\nПеремотка эфира (Pro) убрана: для записи эфира может требоваться разрешение радиостанций.",
-    "en": "New: data usage. See how much internet the radio used today, in the last 7 days and this month. Free for everyone.\nRewind (Pro) was removed: recording a broadcast may need the stations' permission."
+    "az": "Yeni: açıq rəngli «Gündüz» mövzusu və «Avtomatik» seçimi (gündüz açıq, gecə tünd). Ayarlar > Mövzu bölməsində seçin. Hamı üçün pulsuzdur.",
+    "ru": "Новое: светлая тема «День» и режим «Авто» (днём светлая, ночью тёмная). Выберите в разделе Настройки > Тема. Бесплатно для всех.",
+    "en": "New: a light theme, Daylight, and Auto (light by day, dark at night). Choose in Settings > Theme. Free for everyone."
   }
 }
